@@ -1,0 +1,38 @@
+RFEN describes stones on the board.  
+c.f. FEN in chess(https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation)
+
+format:  
+"rank1/rank2/rank3/rank4/rank5/rank6/rank7/rank8 turn"
+
+- rank: count number of stones(or blanks)
+- numbers: Number of consecutive blank cells in a rank.
+- A ~ H: Number of consecutive black stones in a rank.
+- a ~ h: Number of consecutive white stones in a rank.
+- turn: b for black turn, w for white turn.
+
+ex. initial position is "8/8/8/3Aa3/3aA3/8/8/8 b".  
+black's turn.  
+|1|2|3|4|5|6|7|8| |
+|-|-|-|-|-|-|-|-|-|
+| | | | | | | | |1|
+| | | | | | | | |2|
+| | | | | | | | |3|
+| | | |b|w| | | |4|
+| | | |w|b| | | |5|
+| | | | | | | | |6|
+| | | | | | | | |7|
+| | | | | | | | |8|
+
+ex. "H/h/G1/1g/A2B2A/1b2b1/cD1/Ce w"  
+white's turn.  
+|1|2|3|4|5|6|7|8| |
+|-|-|-|-|-|-|-|-|-|
+|b|b|b|b|b|b|b|b|1|
+|w|w|w|w|w|w|w|w|2|
+|b|b|b|b|b|b|b| |3|
+| |w|w|w|w|w|w|w|4|
+|b| | |b|b| | |b|5|
+| |w|w| | |w|w| |6|
+|w|w|w|b|b|b|b| |7|
+|b|b|b|w|w|w|w|w|8|
+
