@@ -4,11 +4,11 @@ c.f. FEN in chess(https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation
 format:  
 "rank1/rank2/rank3/rank4/rank5/rank6/rank7/rank8 turn"
 
-- rank: count number of stones(or blanks)
-- numbers: Number of consecutive blank cells in a rank.
-- A ~ H: Number of consecutive black stones in a rank.
-- a ~ h: Number of consecutive white stones in a rank.
-- turn: b for black turn, w for white turn.
+- rank: count number of stones(or blanks) in a rank.
+- numbers: Number of consecutive blank cells.
+- A ~ H: Number of consecutive black stones.
+- a ~ h: Number of consecutive white stones.
+- turn: b for black's turn, w for white's turn.
 
 ex. initial position is "8/8/8/3Aa3/3aA3/8/8/8 b".  
 black's turn.  
