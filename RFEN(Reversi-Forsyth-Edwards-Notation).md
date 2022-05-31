@@ -8,7 +8,7 @@ format:
 - numbers: Number of consecutive blank cells.
 - A ~ H: Number of consecutive black stones.
 - a ~ h: Number of consecutive white stones.
-- turn: b for black's turn, w for white's turn.
+- turn: b for black's turn, w for white's turn or f for finished(no more moves).
 
 ex. initial position is "8/8/8/3Aa3/3aA3/8/8/8 b".  
 black's turn.  
