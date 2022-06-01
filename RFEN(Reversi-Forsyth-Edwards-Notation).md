@@ -5,9 +5,12 @@ format:
 "rank1/rank2/rank3/rank4/rank5/rank6/rank7/rank8 turn"
 
 - rank: count number of stones(or blanks) in a rank.
-- numbers: Number of consecutive blank cells.
-- A ~ H: Number of consecutive black stones.
-- a ~ h: Number of consecutive white stones.
+- numbers: Number of consecutive blank cells.  
+  1 means 1 blank cell. 8 means all 8 cells in a rank are blank.
+- A ~ H: Number of consecutive black stones.  
+  A means 1 black stone. H means 8 consecutive black stones.
+- a ~ h: Number of consecutive white stones.  
+  a means 1 white stone. h means 8 consecutive white stones.
 - turn: b for black's turn, w for white's turn or f for finished(no more moves).
 
 ex. initial position is "8/8/8/3Aa3/3aA3/8/8/8 b".  
