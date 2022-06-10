@@ -1,0 +1,2 @@
+- https://www.ipsj-kyushu.jp/page/ronbun/hinokuni/1004/1A/1A-2.pdf
+- http://www.soongsky.com/othello/en/
